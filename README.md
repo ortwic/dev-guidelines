@@ -1,6 +1,6 @@
 # Dev guidelines
 
-Rules shared by all projects. Change them here only.
+Rules shared by all projects. Change them here only. This repository has no code: changes go directly to `main`.
 
 - [style-guide.md](style-guide.md): code, names, files, tests
 - [contributing.md](contributing.md): branches, commits, pull requests
