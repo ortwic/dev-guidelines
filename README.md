@@ -4,7 +4,8 @@ Rules shared by all projects. Change them here only.
 
 - [style-guide.md](style-guide.md): code, names, files, tests
 - [contributing.md](contributing.md): branches, commits, pull requests
-- [agents.md](agents.md): working notes for agents
+- [agent-rules.md](agent-rules.md): working notes for agents
+- [svelte.md](svelte.md), [rxjs.md](rxjs.md), [firebase.md](firebase.md), [vitest.md](vitest.md): rules per technology
 
 ## Use in a project
 
