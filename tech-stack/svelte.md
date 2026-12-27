@@ -8,3 +8,5 @@ On top of the [style guide](../style-guide.md).
 - `$store` subscribes only when read; a stream must not write component state.
 - `$effect` and `onMount` run in declaration order; `$effect.pre` runs before both.
 - Objects of libraries such as Firestore, CodeMirror or Tabulator: `$state.raw` instead of `$state` (proxies).
+- No DOM lookups (`querySelector`, `document.activeElement`): use `bind:this`, `use:` actions or the bindings of
+  `<svelte:document>`.
